@@ -5,7 +5,7 @@ A Python command-line utility to monitor real-time stock price quotes (LTP, open
 ## Features
 
 - Fetches live quotes directly from the official NSE API.
-- Implements `curl-cffi` to mimic standard browser signatures and bypass 403 Forbidden errors.
+- Implements `curl-cffi` to mimic standard browser headers.
 - **Single Fetch Mode**: Retrieves quotes once and logs them to a CSV file.
 - **Live Monitor Mode**: Runs a terminal dashboard that refreshes at a custom interval and logs prices continuously.
 
@@ -57,6 +57,11 @@ python live_tracker.py --symbols INFY,TCS --monitor --interval 10 --output price
 - `-i`, `--interval`: Refresh interval in seconds for monitor mode (default: `30`).
 - `-o`, `--output`: CSV path to write or log quotes data.
 
+## Disclaimer
+
+This project is for educational and research purposes only. The developers are not responsible for any trading decisions or actions taken based on the data retrieved by this tool. Always verify financial data from official platforms.
+
 ## License
 
 This project is licensed under the MIT License.
+
